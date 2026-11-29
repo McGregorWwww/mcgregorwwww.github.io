@@ -1,5 +1,5 @@
 {
- "citedby": 2730,
+ "citedby": 2745,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1740,
+   "cites": 1747,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -51,7 +51,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:KlAtU1dfN6UC": {
-   "cites": 14,
+   "cites": 15,
    "kind": "conference",
    "lead": true,
    "title": "ZEBRA: Towards Zero-Shot Cross-Subject Generalization for Universal Brain Visual Decoding",
@@ -75,7 +75,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:Se3iqnhoufwC": {
-   "cites": 14,
+   "cites": 15,
    "kind": "conference",
    "lead": true,
    "title": "Neurons: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 204,
+   "cites": 209,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -139,7 +139,7 @@
    "year": 2026
   },
   "KDNRnW0AAAAJ:_FxGoFyzp5QC": {
-   "cites": 41,
+   "cites": 42,
    "kind": "conference",
    "lead": false,
    "title": "Interpretable bilingual multimodal large language model for diverse biomedical tasks",
@@ -169,6 +169,14 @@
    "title": "MS-SSD: Multi-scale single shot detector for ship detection in remote sensing images",
    "venue": "Applied Intelligence 53 (2), 1586-1604, 2023",
    "year": 2023
+  },
+  "KDNRnW0AAAAJ:qxL8FJ1GzNcC": {
+   "cites": 0,
+   "kind": "journal",
+   "lead": false,
+   "title": "Language-driven segmentation foundation model for general medical image analysis",
+   "venue": "US Patent App. 19/435,798, 2026",
+   "year": 2026
   },
   "KDNRnW0AAAAJ:roLk4NBRz8UC": {
    "cites": 6,
@@ -206,10 +214,10 @@
  },
  "summary": {
   "conference": 10,
-  "journal": 7,
+  "journal": 8,
   "lead": 12,
-  "papers": 23,
+  "papers": 24,
   "preprint": 6
  },
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
