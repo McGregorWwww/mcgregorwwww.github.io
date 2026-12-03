@@ -1,5 +1,5 @@
 {
- "citedby": 2746,
+ "citedby": 2747,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1748,
+   "cites": 1749,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
