@@ -1,5 +1,5 @@
 {
- "citedby": 2752,
+ "citedby": 2767,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1750,
+   "cites": 1756,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -19,7 +19,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:3fE2CSJIrl8C": {
-   "cites": 55,
+   "cites": 57,
    "kind": "conference",
    "lead": false,
    "title": "Token Activation Map to Visually Explain Multimodal LLMs",
@@ -59,7 +59,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:LkGwnXOMwfcC": {
-   "cites": 70,
+   "cites": 72,
    "kind": "conference",
    "lead": false,
    "title": "Touchstone benchmark: Are we on the right way for evaluating AI algorithms for medical segmentation?",
@@ -75,7 +75,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:Se3iqnhoufwC": {
-   "cites": 15,
+   "cites": 16,
    "kind": "conference",
    "lead": true,
    "title": "Neurons: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction",
@@ -83,7 +83,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:Tyk-4Ss8FVUC": {
-   "cites": 120,
+   "cites": 121,
    "kind": "conference",
    "lead": true,
    "title": "DHC: Dual-debiased heterogeneous co-training framework for class-imbalanced semi-supervised medical image segmentation",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 209,
+   "cites": 211,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -123,7 +123,7 @@
    "year": 2026
   },
   "KDNRnW0AAAAJ:YsMSGLbcyi4C": {
-   "cites": 126,
+   "cites": 127,
    "kind": "conference",
    "lead": true,
    "title": "AllSpark: Reborn Labeled Features from Unlabeled in Transformer for Semi-Supervised Semantic Segmentation",
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
