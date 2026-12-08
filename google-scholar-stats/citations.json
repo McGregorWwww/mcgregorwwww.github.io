@@ -1,5 +1,5 @@
 {
- "citedby": 2767,
+ "citedby": 2773,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1756,
+   "cites": 1758,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -51,7 +51,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:KlAtU1dfN6UC": {
-   "cites": 16,
+   "cites": 17,
    "kind": "conference",
    "lead": true,
    "title": "ZEBRA: Towards Zero-Shot Cross-Subject Generalization for Universal Brain Visual Decoding",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 211,
+   "cites": 212,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -123,7 +123,7 @@
    "year": 2026
   },
   "KDNRnW0AAAAJ:YsMSGLbcyi4C": {
-   "cites": 127,
+   "cites": 128,
    "kind": "conference",
    "lead": true,
    "title": "AllSpark: Reborn Labeled Features from Unlabeled in Transformer for Semi-Supervised Semantic Segmentation",
@@ -163,7 +163,7 @@
    "year": 2023
   },
   "KDNRnW0AAAAJ:kNdYIx-mwKoC": {
-   "cites": 73,
+   "cites": 74,
    "kind": "journal",
    "lead": false,
    "title": "MS-SSD: Multi-scale single shot detector for ship detection in remote sensing images",
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-06"
+ "updated": "2026-12-08"
 }
