@@ -115,7 +115,6 @@ redirect_from:
         <li><svg width="22" height="12" viewBox="0 0 22 12"><circle cx="11" cy="6" r="4.5" style="fill:var(--accent)"/></svg>first / co-first author</li>
         <li><svg width="22" height="12" viewBox="0 0 22 12"><circle cx="11" cy="6" r="4" style="fill:var(--surface)" class="lg-s" stroke-width="1.6"/></svg>co-author</li>
         <li><svg width="22" height="12" viewBox="0 0 22 12"><circle cx="11" cy="6" r="4" style="fill:var(--surface)" class="lg-s" stroke-width="1.6"/><circle cx="11" cy="6" r="6.5" fill="none" class="lg-s" stroke-width=".8"/></svg>oral / award</li>
-        <li><svg width="22" height="12" viewBox="0 0 22 12"><circle cx="11" cy="6" r="6" style="fill:var(--crimson);opacity:.2"/><circle cx="11" cy="6" r="4" style="fill:var(--crimson)"/></svg>featured work</li>
         <li><svg width="22" height="12" viewBox="0 0 22 12"><path d="M1 8 Q11 0 21 6" fill="none" class="lg-s" stroke-width="2"/></svg>my main thread</li>
         <li><svg width="22" height="12" viewBox="0 0 22 12"><path d="M1 6 H21" class="lg-s" stroke-width="1.1" stroke-dasharray="3 3"/></svg><button id="links-toggle">show shared ideas</button></li>
       </ul>
