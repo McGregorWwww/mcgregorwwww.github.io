@@ -626,7 +626,7 @@ html[data-tpl="home"] .news-list a:hover{
 }
 
 html[data-tpl="home"] .flag{
-  font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.02em;
   color:var(--accent);border:1px solid var(--accent);padding:0 5px;margin-left:5px;
   white-space:nowrap;vertical-align:1px;
 }
@@ -1065,8 +1065,8 @@ html[data-tpl="home"] .hcard.live{
 }
 
 html[data-tpl="home"] .hcard .hk{
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--muted);margin:0 0 6px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.03em;
+  color:var(--muted);margin:0 0 6px;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis
 }
 
@@ -1625,8 +1625,8 @@ html[data-tpl="home"] .fig-bar{
 /* sized so the longest venue ("NATURE CANCER 2026") still fits beside the
    index inside the 164px figure column, rather than ellipsing away the year */
 html[data-tpl="home"] .ven-plate{
-  font-family:var(--mono);font-size:9px;font-weight:500;
-  letter-spacing:.06em;text-transform:uppercase;
+  font-family:var(--mono);font-size:9.5px;font-weight:500;
+  letter-spacing:.02em;
   background:var(--accent);color:var(--on-accent);padding:3px 7px;line-height:1.55;
   min-width:0;white-space:nowrap
 }
@@ -1741,7 +1741,7 @@ html[data-tpl="home"] .pub-body .plinks{
 
 /* taxonomy, capping the figure column: domain tag, then the topics under it */
 html[data-tpl="home"] .taxo{
-  font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--mono);font-size:10px;letter-spacing:.02em;
   color:var(--accent);margin:0 0 5px;
   display:flex;flex-direction:column;align-items:flex-start;gap:4px
 }
@@ -1834,8 +1834,8 @@ html[data-tpl="home"] .news-list em::before{
 }
 
 html[data-tpl="home"] .ven-tag{
-  font-family:var(--mono);font-style:normal;font-size:8.5px;letter-spacing:.08em;
-  text-transform:uppercase;color:var(--accent);
+  font-family:var(--mono);font-style:normal;font-size:9.5px;letter-spacing:.02em;
+  color:var(--accent);
   border:1px solid var(--accent);padding:0 5px;line-height:1.6
 }
 
@@ -1909,7 +1909,7 @@ html[data-tpl="home"] body.theming *::after{
 }
 
 html[data-tpl="home"] .dom{
-  font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.02em;cursor:pointer;
   color:var(--c);background:none;border:0;padding:0;display:inline-flex;align-items:center;gap:5px
 }
 
@@ -1953,7 +1953,7 @@ html[data-tpl="home"] .cats{
 }
 
 html[data-tpl="home"] .cat{
-  font-family:var(--mono);font-size:9px;letter-spacing:.05em;color:var(--muted);
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.01em;color:var(--muted);
   background:var(--thumbbg);border:1px solid var(--rule);padding:0 6px;cursor:pointer;transition:all .22s ease
 }
 
@@ -2225,8 +2225,8 @@ html[data-tpl="home"] .lb-cap{
 }
 
 html[data-tpl="home"] .lb-plate{
-  flex:0 0 auto;font-family:var(--mono);font-size:9px;font-weight:500;
-  letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;
+  flex:0 0 auto;font-family:var(--mono);font-size:9.5px;font-weight:500;
+  letter-spacing:.02em;white-space:nowrap;
   background:var(--accent);color:var(--on-accent);padding:3px 7px;line-height:1.55
 }
 
