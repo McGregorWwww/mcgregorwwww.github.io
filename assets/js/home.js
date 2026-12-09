@@ -47,7 +47,7 @@ const PUBS = [
     title:'UniEval: Unified Holistic Evaluation for Unified Multimodal Understanding and Generation',
     authors:[['Yi Li',0],['Haonan Wang',1],['Qixiang Zhang',0],['Boyu Xiao',0],['Chenchang Hu',0],['Hualiang Wang',0],['Xiaomeng Li',0]],
     img:'UniEval.png', scholar:'KDNRnW0AAAAJ:8k81kl-MbHgC', links:[['Paper','https://arxiv.org/abs/2505.10483'],['Code','https://github.com/xmed-lab/UniEval']] },
-  { id:'xmedgpt', venue:'Nature BME', year:2026, t:2025.62, dom:'med', me:0, tag:'Accepted in Principle', note:'Accepted in principle', cats:['foundation','interpret'], short:'XMedGPT',
+  { id:'xmedgpt', venue:'Nature BME', year:2026, t:2025.62, dom:'med', me:0, key:1, tag:'Accepted in Principle', note:'Accepted in principle', cats:['foundation','interpret'], short:'XMedGPT',
     // Accepted in principle by Nature Biomedical Engineering; no DOI, volume
     // or pages until it is published. t stays at the arXiv date, which is
     // where the paper belongs on the research map.
@@ -56,7 +56,7 @@ const PUBS = [
     // No Code link: the paper states "The code used in this study will be
     // publicly released after the manuscript is published."
     img:'xmedgpt.png', scholar:'KDNRnW0AAAAJ:5nxA0vEk-isC', links:[['Paper','https://arxiv.org/abs/2505.06898']] },
-  { id:'rcmed', venue:'Nature Cancer', year:2026, t:2025.45, dom:'med', me:1, tag:'Accepted in Principle', note:'Accepted in principle', cats:['foundation','seg'], short:'SyRe',
+  { id:'rcmed', venue:'Nature Cancer', year:2026, t:2025.45, dom:'med', me:1, key:1, tag:'Accepted in Principle', note:'Accepted in principle', cats:['foundation','seg'], short:'SyRe',
     // Renamed on arXiv; the old title was "Reinforced Correlation Between
     // Vision and Language for Precise Medical AI Assistant". Accepted in
     // principle by Nature Cancer on 2026-11-05 (NATCANCER-A21239C); no DOI or
@@ -64,7 +64,7 @@ const PUBS = [
     title:'Synergistic Vision-Language Reinforcement Enables Scalable On-Demand Analysis across Diverse Clinical Imaging Tasks',
     authors:[['Haonan Wang',1,'†'],['Jiaji Mao',0,'†'],['Lehan Wang',0],['Qixiang Zhang',0],['Marawan Elbatel',0],['Yi Qin',0],['Huijun Hu',0],['Baoxun Li',0],['Wenhui Deng',0],['Weifeng Qin',0],['Hongrui Li',0],['Jialin Liang',0],['Jun Shen',0],['Xiaomeng Li',0]],
     img:'SyRe.png', scholar:'KDNRnW0AAAAJ:UebtZRa9Y70C', links:[['Paper','https://arxiv.org/abs/2505.03380'],['Code','https://github.com/xmed-lab/SyRe']] },
-  { id:'neurons', venue:'ICCV', year:2025, t:2025.50, dom:'hum', me:1, cats:['brain'], short:'Neurons',
+  { id:'neurons', venue:'ICCV', year:2025, t:2025.50, dom:'hum', me:1, key:1, cats:['brain'], short:'Neurons',
     title:'Neurons: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction',
     authors:[['Haonan Wang',1,'†'],['Qixiang Zhang',0,'†'],['Lehan Wang',0],['Xuanqi Huang',0],['Xiaomeng Li',0]],
     img:'Neurons.png', doi:'10.1109/ICCV51701.2025.01707', pages:'18367--18376', scholar:'KDNRnW0AAAAJ:Se3iqnhoufwC', links:[['Paper','https://arxiv.org/abs/2503.11167'],['Code','https://github.com/xmed-lab/NEURONS']] },
@@ -231,7 +231,7 @@ function buildMap(){
     const a = angleOf(p.t), r = DOMAINS[p.dom].r;
     const [x0,y0] = polar(CORE + 4, a), [x1,y1] = polar(r - 7, a);
     rayEls[p.id] = el('line', { x1:f1(x0), y1:f1(y0), x2:f1(x1), y2:f1(y1), class:'ray',
-                                stroke:DOMAINS[p.dom].color }, rays);
+                                stroke:p.key ? 'var(--crimson)' : DOMAINS[p.dom].color }, rays);
   });
 
   // cross-domain idea links: quadratic chords bowed toward the core
@@ -275,13 +275,14 @@ function buildMap(){
   const ng = el('g', { id:'nodes' }, svg);
   PUBS.forEach(p => {
     const D = DOMAINS[p.dom], a = angleOf(p.t), [x,y] = polar(D.r, a);
-    const g = el('g', { class:'node', 'data-id':p.id, 'data-dom':p.dom, tabindex:0, role:'button',
+    const col = p.key ? 'var(--crimson)' : D.color;
+    const g = el('g', { class:p.key ? 'node key' : 'node', 'data-id':p.id, 'data-dom':p.dom, tabindex:0, role:'button',
                         'aria-label':p.short + ', ' + p.venue + ' ' + p.year }, ng);
     const pin = el('g', { class:'pin' }, g);
-    el('circle', { cx:f1(x), cy:f1(y), r:13, class:'halo', fill:D.color }, pin);
-    if (p.award) el('circle', { cx:f1(x), cy:f1(y), r:9.5, fill:'none', stroke:D.color, 'stroke-width':.9 }, pin);
+    el('circle', { cx:f1(x), cy:f1(y), r:13, class:'halo', fill:col }, pin);
+    if (p.award || p.key) el('circle', { cx:f1(x), cy:f1(y), r:9.5, fill:'none', stroke:col, 'stroke-width':p.key ? 1 : .9 }, pin);
     el('circle', { cx:f1(x), cy:f1(y), r:p.me ? 6 : 5, class:'dot',
-                   fill:p.me ? D.color : 'var(--surface)', stroke:D.color, 'stroke-width':p.me ? 0 : 1.8 }, pin);
+                   fill:p.me ? col : 'var(--surface)', stroke:col, 'stroke-width':p.me ? 0 : 1.8 }, pin);
 
     // radial label, flipped on the left half so it always reads left → right
     const out = LBL_SIDE[p.id] !== 'in';

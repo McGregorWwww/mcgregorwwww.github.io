@@ -938,6 +938,23 @@ html[data-tpl="home"] .node:hover .lbl, html[data-tpl="home"] .node.hot .lbl{
   fill:var(--ink);font-weight:500
 }
 
+/* flagship works highlighted in vintage crimson on the research map */
+html[data-tpl="home"] .node.key .halo{
+  opacity:.12
+}
+
+html[data-tpl="home"] .node.key:hover .halo, html[data-tpl="home"] .node.key.hot .halo{
+  opacity:.24
+}
+
+html[data-tpl="home"] .node.key .lbl{
+  fill:var(--crimson);font-weight:600
+}
+
+html[data-tpl="home"] .node.key:hover .lbl, html[data-tpl="home"] .node.key.hot .lbl{
+  fill:var(--crimson);font-weight:700
+}
+
 @keyframes pop{
 0%{transform:scale(0);opacity:0}70%{transform:scale(1.25)}100%{transform:scale(1);opacity:1}
 }
