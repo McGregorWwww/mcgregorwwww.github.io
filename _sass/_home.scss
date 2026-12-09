@@ -82,6 +82,7 @@ html[data-tpl="home"]{
      tidiness -- GitHub Pages compiles this with sass 3.7.4, which crashes on a
      quoted url() inside a custom property (see the note on .vkey::before). */
   --brush:linear-gradient(94deg,rgba(154,190,214,.84) 0%,rgba(154,190,214,.56) 58%,rgba(154,190,214,.28) 100%);
+  --brush-news:linear-gradient(94deg,rgba(154,190,214,.68) 0%,rgba(154,190,214,.44) 58%,rgba(154,190,214,.20) 100%);
   /* three research domains — one vintage blue family, three depths */
   --d-med:#6991AD;
   --d-nat:#33678C;
@@ -1811,6 +1812,10 @@ html[data-tpl="home"] .news-list em::before{
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat
 }
 
+html[data-tpl="home"] .news-list em::before{
+  background-image:var(--brush-news)
+}
+
 html[data-tpl="home"] .ven-tag{
   font-family:var(--mono);font-style:normal;font-size:8.5px;letter-spacing:.08em;
   text-transform:uppercase;color:var(--accent);
@@ -2601,6 +2606,7 @@ html[data-tpl="home"][data-theme="midnight"]{
      text it sits under: the acronym stays light-on-dark, so the wash reads as
      a tint of the ink rather than a colour of its own. */
   --brush:linear-gradient(94deg,rgba(102,156,192,.50) 0%,rgba(102,156,192,.32) 58%,rgba(102,156,192,.14) 100%);
+  --brush-news:linear-gradient(94deg,rgba(102,156,192,.40) 0%,rgba(102,156,192,.25) 58%,rgba(102,156,192,.10) 100%);
   --d-med:#5481A1; --d-nat:#7BAFD2; --d-hum:#C2DCEF;
   --core-a:#295A7E; --core-b:#163752; --core-hi:#DCE6EE; --core-sub:#9EC0D9;
   --core-ink:#F5F0E6;         /* the core stays light-on-dark in both themes */
