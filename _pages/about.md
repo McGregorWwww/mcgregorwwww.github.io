@@ -106,7 +106,7 @@ redirect_from:
            and lights each row as the windows read that level. -->
       <div class="vsr" id="vsr">
         <div class="vsr-hub" id="vsr-hub">
-          <span class="vsr-k">shared space &middot; <span id="vsr-n">9 / 9</span> features</span>
+          <span class="vsr-k">Shared Space &middot; <span id="vsr-n">9 / 9</span> features</span>
           <div class="vsr-grid" id="vsr-grid"></div>
         </div>
       </div>

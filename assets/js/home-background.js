@@ -91,7 +91,7 @@
   const B = layer(bannerHost);
   const read = document.createElement('div'); read.className = 'bp-read'; bannerHost.appendChild(read);
   const title = document.createElement('div'); title.className = 'bp-title';
-  title.innerHTML = '<span>sheet <b>01</b></span><span>scale 1:24</span><span id="bp-xy">— , —</span>';
+  title.innerHTML = '<span>Sheet <b>01</b></span><span>Scale 1:24</span><span id="bp-xy">— , —</span>';
   bannerHost.appendChild(title);
   const xy = title.querySelector('#bp-xy');
   const bNodes = [];

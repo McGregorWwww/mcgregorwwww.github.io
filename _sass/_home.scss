@@ -193,8 +193,7 @@ html[data-tpl="home"] .mini-name{
 
 html[data-tpl="home"] .mini-nav{
   margin-left:auto;display:flex;gap:20px;align-items:center;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;
-  text-transform:uppercase;
+  font-family:var(--mono);font-size:12px;letter-spacing:.01em;
 }
 
 html[data-tpl="home"] .mini-nav a{
@@ -346,8 +345,8 @@ html[data-tpl="home"] .ava{
 }
 
 html[data-tpl="home"] .eyebrow{
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.17em;
-  text-transform:uppercase;color:var(--accent);margin:0 0 12px;
+  font-family:var(--mono);font-size:12px;letter-spacing:.02em;
+  color:var(--accent);margin:0 0 12px;
   display:flex;align-items:center;gap:9px;
 }
 
@@ -520,8 +519,8 @@ html[data-tpl="home"] .interests{
 }
 
 html[data-tpl="home"] .interests i{
-  font-style:normal;font-weight:500;color:var(--ink);text-transform:uppercase;
-  letter-spacing:.11em;font-size:10px;margin-right:3px
+  font-style:normal;font-weight:600;color:var(--ink);
+  letter-spacing:.01em;font-size:11px;margin-right:3px
 }
 
 html[data-tpl="home"] .interests .dot{
@@ -740,8 +739,8 @@ html[data-tpl="home"] .thread-title{
 }
 
 html[data-tpl="home"] .thread-title .k{
-  display:block;font-family:var(--mono);font-size:10px;letter-spacing:.15em;
-  text-transform:uppercase;color:var(--accent);margin-bottom:5px
+  display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;
+  color:var(--accent);margin-bottom:5px
 }
 
 /* 1.5rem over a wider measure, rather than 1.72rem over 46ch: the question
@@ -1259,8 +1258,8 @@ html[data-tpl="home"] .chap.dim > *{
 }
 
 html[data-tpl="home"] .chap .ck{
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;
-  text-transform:uppercase;color:var(--c);margin:0 0 7px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.02em;
+  color:var(--c);margin:0 0 7px;
   display:flex;justify-content:space-between
 }
 
@@ -1293,7 +1292,7 @@ html[data-tpl="home"] .dv-win canvas{
 html[data-tpl="home"] .dv-step{
   position:absolute;left:0;right:0;top:0;margin:0;padding:6px 8px;
   display:flex;justify-content:space-between;gap:8px;pointer-events:none;
-  font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;
+  font-family:var(--mono);font-size:10px;letter-spacing:.02em;
   color:rgba(255,255,255,.82);
   background:rgba(0,0,0,.62)
 }
@@ -1360,8 +1359,8 @@ html[data-tpl="home"] .vsr-hub.all-in{
 
 /* sits right under the neck, reading on from the disc's own title */
 html[data-tpl="home"] .vsr-k{
-  align-self:center;font-family:var(--mono);font-size:9px;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--accent)
+  align-self:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;
+  color:var(--accent)
 }
 
 /* all nine features are in: the disc above answers with one ring */
@@ -1387,7 +1386,7 @@ html[data-tpl="home"] .vsr-grid{
 }
 
 html[data-tpl="home"] .vsr-col{
-  font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--mono);font-size:10px;letter-spacing:.02em;
   color:var(--c);text-align:center;padding-bottom:0
 }
 
@@ -1468,7 +1467,7 @@ html[data-tpl="home"] .orderbar + .count{
 }
 
 html[data-tpl="home"] .olab{
-  font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--mono);font-size:10px;letter-spacing:.02em;
   color:var(--muted);white-space:nowrap
 }
 
@@ -1504,7 +1503,7 @@ html[data-tpl="home"] .filterbar{
 }
 
 html[data-tpl="home"] .fgrp{
-  font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--mono);font-size:10px;letter-spacing:.02em;
   color:var(--muted);margin:0 2px 0 0;white-space:nowrap
 }
 
@@ -1870,8 +1869,8 @@ html[data-tpl="home"] .pub:hover .metric b{color:var(--accent)}
    (visible on load) and inside the mini header once the banner scrolls away. */
 html[data-tpl="home"] .theme-toggle{
   all:unset;cursor:pointer;display:flex;align-items:center;gap:7px;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;
-  text-transform:uppercase;color:var(--muted);
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;
+  color:var(--muted);
   padding:5px 9px;border:1px solid var(--rule);
   transition:color .25s ease,border-color .25s ease;
 }
@@ -2068,7 +2067,7 @@ html[data-tpl="home"] .trio > div + div{
 /* each column's label sits under its own rule, which caps the column the way
    .sec-head caps the section */
 html[data-tpl="home"] .trio .sub{
-  font-family:var(--mono);font-size:10px;letter-spacing:.11em;text-transform:uppercase;
+  font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.01em;
   color:var(--accent);margin:0 0 10px;padding-bottom:7px;
   border-bottom:1px solid var(--rule);position:relative;
 }
@@ -2573,7 +2572,7 @@ html[data-tpl="home"] .bp-read.on{
 html[data-tpl="home"] .bp-title{
   position:absolute;right:0;bottom:0;z-index:1;pointer-events:none;
   display:grid;grid-template-columns:auto auto auto;
-  font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.02em;
   color:var(--muted);border-top:1px solid rgba(var(--accent-rgb),.16);border-left:1px solid rgba(var(--accent-rgb),.16);
   background:var(--band);
   background:color-mix(in srgb, var(--band) 60%, transparent);
