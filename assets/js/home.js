@@ -786,13 +786,14 @@ function buildPubs(){
     // The citation line between title and authors. VENUES is keyed by the
     // acronym, so "(ICCV)" comes from the key itself -- no second list to keep
     // in sync. The acronym is what a reader recognises, so it carries the
-    // weight on an otherwise italic line. Nature Cancer is its own acronym, so
-    // the guard marks the whole name instead of writing it twice. A preprint
-    // is not a venue, so arXiv stays plain.
+    // weight on an otherwise italic line. A journal whose full name is what
+    // readers know it by has `plate` instead: the full name stands alone on
+    // this line, and only the narrow figure plate gets the short form. A
+    // preprint is not a venue, so arXiv stays plain.
     const vmeta = VENUES[p.venue];
     const vkey = s => '<span class="vkey">' + s + '</span>';
     const venueLong = vmeta
-      ? (vmeta.full === p.venue
+      ? (vmeta.full === p.venue || vmeta.plate
           ? vkey(vmeta.full)
           : vmeta.full + ' (' + vkey(p.venue) + ')')
       : (p.venue === 'arXiv' ? 'arXiv preprint' : vkey(p.venue));
@@ -940,9 +941,12 @@ function initNews(){
 const VENUES = {
   TMI:     { type:'article',   full:'IEEE Transactions on Medical Imaging' },
   'Nature Cancer': { type:'article', full:'Nature Cancer' },
-  // The plate and the citation line show the short form; the BibTeX entry
-  // needs the name a bibliography expects.
-  'Nature BME': { type:'article', full:'Nature Biomedical Engineering' },
+  // `plate` marks a venue readers know by its full name: the citation line
+  // prints that name alone, with no "(Nature BME)" after it, and the short
+  // form is used only on the figure plate, which is 164px wide and cannot
+  // take the full name. The key stays short because it is also the BibTeX
+  // key's venue part and the VENUE_TIER lookup.
+  'Nature BME': { type:'article', full:'Nature Biomedical Engineering', plate:'Nature BME' },
   AAAI:    { type:'inproceedings', full:'AAAI Conference on Artificial Intelligence' },
   CVPR:    { type:'inproceedings', full:'IEEE/CVF Conference on Computer Vision and Pattern Recognition' },
   ICCV:    { type:'inproceedings', full:'IEEE/CVF International Conference on Computer Vision' },
