@@ -47,7 +47,10 @@ const PUBS = [
     title:'UniEval: Unified Holistic Evaluation for Unified Multimodal Understanding and Generation',
     authors:[['Yi Li',0],['Haonan Wang',1],['Qixiang Zhang',0],['Boyu Xiao',0],['Chenchang Hu',0],['Hualiang Wang',0],['Xiaomeng Li',0]],
     img:'UniEval.png', scholar:'KDNRnW0AAAAJ:8k81kl-MbHgC', links:[['Paper','https://arxiv.org/abs/2505.10483'],['Code','https://github.com/xmed-lab/UniEval']] },
-  { id:'xmedgpt', venue:'arXiv', year:2025, t:2025.62, dom:'med', me:0, cats:['foundation','interpret'], short:'XMedGPT',
+  { id:'xmedgpt', venue:'Nature BME', year:2026, t:2025.62, dom:'med', me:0, tag:'Accepted in Principle', note:'Accepted in principle', cats:['foundation','interpret'], short:'XMedGPT',
+    // Accepted in principle by Nature Biomedical Engineering; no DOI, volume
+    // or pages until it is published. t stays at the arXiv date, which is
+    // where the paper belongs on the research map.
     title:'Multi-Modal Explainable Medical AI Assistant for Trustworthy Human-AI Collaboration',
     authors:[['Honglong Yang',0],['Shanshan Song',0],['Yi Qin',0],['Lehan Wang',0],['Haonan Wang',1],['Xinpeng Ding',0],['Qixiang Zhang',0],['Bodong Du',0],['Xiaomeng Li',0]],
     // No Code link: the paper states "The code used in this study will be
@@ -665,20 +668,22 @@ const attrEsc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
    top, so forgetting to add one can never silently promote a paper.
    --------------------------------------------------------------------------- */
 const VENUE_TIER = {
-  'Nature Cancer':1, CVPR:2, NeurIPS:3, ICCV:4, AAAI:5, ICLR:6, TMI:7, MICCAI:8, arXiv:99
+  'Nature Cancer':1, 'Nature BME':2, CVPR:3, NeurIPS:4, ICCV:5, AAAI:6, ICLR:7, TMI:8, MICCAI:9, arXiv:99
 };
 const tierOf = p => VENUE_TIER[p.venue] || 90;
 
 /* PINNED overrides the venue ranking for named papers in the default order:
    the value is the position the paper should hold (1 = first). It exists for
    the case the tier table cannot express -- a paper whose standing comes from
-   its reception rather than from where it appeared. UCTransNet is pinned to
-   second: it is an AAAI paper, which the table puts behind the vision
+   its reception rather than from where it appeared. UCTransNet is pinned
+   third: it is an AAAI paper, which the table puts behind the vision
    conferences, but it is the most cited work here (Top-1 Influential at the
-   venue), so it belongs next to the Nature Cancer paper rather than seventh.
+   venue), so it belongs among the leading papers rather than seventh. It sits
+   third rather than second because the two Nature-family papers take the
+   first two seats on venue standing alone.
    Keep this table short: anything long enough to need maintaining belongs in
    VENUE_TIER instead. */
-const PINNED = { uctransnet:2 };
+const PINNED = { uctransnet:3 };
 
 /* 'default' ranks pinned papers first, then by venue standing, then by my own
    role, then recency. Role is below venue, not above it: it lifts a paper over
@@ -935,6 +940,9 @@ function initNews(){
 const VENUES = {
   TMI:     { type:'article',   full:'IEEE Transactions on Medical Imaging' },
   'Nature Cancer': { type:'article', full:'Nature Cancer' },
+  // The plate and the citation line show the short form; the BibTeX entry
+  // needs the name a bibliography expects.
+  'Nature BME': { type:'article', full:'Nature Biomedical Engineering' },
   AAAI:    { type:'inproceedings', full:'AAAI Conference on Artificial Intelligence' },
   CVPR:    { type:'inproceedings', full:'IEEE/CVF Conference on Computer Vision and Pattern Recognition' },
   ICCV:    { type:'inproceedings', full:'IEEE/CVF International Conference on Computer Vision' },
