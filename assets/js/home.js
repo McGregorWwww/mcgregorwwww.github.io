@@ -64,7 +64,7 @@ const PUBS = [
     title:'Synergistic Vision-Language Reinforcement Enables Scalable On-Demand Analysis across Diverse Clinical Imaging Tasks',
     authors:[['Haonan Wang',1,'†'],['Jiaji Mao',0,'†'],['Lehan Wang',0],['Qixiang Zhang',0],['Marawan Elbatel',0],['Yi Qin',0],['Huijun Hu',0],['Baoxun Li',0],['Wenhui Deng',0],['Weifeng Qin',0],['Hongrui Li',0],['Jialin Liang',0],['Jun Shen',0],['Xiaomeng Li',0]],
     img:'SyRe.png', scholar:'KDNRnW0AAAAJ:UebtZRa9Y70C', links:[['Paper','https://arxiv.org/abs/2505.03380'],['Code','https://github.com/xmed-lab/SyRe']] },
-  { id:'neurons', venue:'ICCV', year:2025, t:2025.50, dom:'hum', me:1, key:1, cats:['brain'], short:'Neurons',
+  { id:'neurons', venue:'ICCV', year:2025, t:2025.50, dom:'hum', me:1, cats:['brain'], short:'Neurons',
     title:'Neurons: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction',
     authors:[['Haonan Wang',1,'†'],['Qixiang Zhang',0,'†'],['Lehan Wang',0],['Xuanqi Huang',0],['Xiaomeng Li',0]],
     img:'Neurons.png', doi:'10.1109/ICCV51701.2025.01707', pages:'18367--18376', scholar:'KDNRnW0AAAAJ:Se3iqnhoufwC', links:[['Paper','https://arxiv.org/abs/2503.11167'],['Code','https://github.com/xmed-lab/NEURONS']] },
@@ -92,7 +92,7 @@ const PUBS = [
     title:'DHC: Dual-debiased Heterogeneous Co-training Framework for Class-imbalanced Semi-supervised Medical Image Segmentation',
     authors:[['Haonan Wang',1],['Xiaomeng Li',0]],
     img:'DHC.png', doi:'10.1007/978-3-031-43898-1_56', pages:'582--591', scholar:'KDNRnW0AAAAJ:Tyk-4Ss8FVUC', links:[['Paper','https://arxiv.org/abs/2307.11960'],['Code','https://github.com/xmed-lab/DHC']] },
-  { id:'uctransnet', venue:'AAAI', year:2022, t:2022.12, dom:'med', me:1, award:1, tag:'Top-1 Influential', cats:['seg'], short:'UCTransNet',
+  { id:'uctransnet', venue:'AAAI', year:2022, t:2022.12, dom:'med', me:1, key:1, award:1, tag:'Top-1 Influential', cats:['seg'], short:'UCTransNet',
     title:'UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer',
     authors:[['Haonan Wang',1],['Peng Cao',0],['Jiaqi Wang',0],['Osmar R. Zaiane',0]],
     img:'UCTransNet.png', doi:'10.1609/aaai.v36i3.20144', vol:'36', num:'3', pages:'2441--2449', scholar:'KDNRnW0AAAAJ:2osOgNQ5qMEC', links:[['Paper','https://ojs.aaai.org/index.php/AAAI/article/view/20144'],['Code','https://github.com/McGregorWwww/UCTransNet']] }
