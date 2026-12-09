@@ -16,8 +16,8 @@
      which reads as depth. Kept at 1 when the user asked for less motion:
      parallax is exactly the kind of movement that setting is about. */
   const PARALLAX = REDUCED ? 1 : .55;
-  let INK = '42,74,128';                        // --accent-rgb, refreshed on palette change
-  const readInk = () => (getComputedStyle(root).getPropertyValue('--accent-rgb').trim() || '42,74,128');
+  let INK = '32,79,115';                        // --accent-rgb, refreshed on palette change
+  const readInk = () => (getComputedStyle(root).getPropertyValue('--accent-rgb').trim() || '32,79,115');
   const root = document.documentElement;
   const colW = () => parseFloat(getComputedStyle(root).getPropertyValue('--col')) || 1080;
 
@@ -176,7 +176,7 @@
        from their own ticks as the page scrolled. */
     const g = Math.max(0, (W - colW()) / 2);
     if (g > 40) {
-      c.font = '8.5px "IBM Plex Mono", monospace';
+      c.font = '8.5px "Source Serif 4", Palatino, Georgia, serif';
       c.textBaseline = 'middle';
       const tick0 = -(scrollY % MAJOR);
       for (let y = tick0; y < H + MINOR; y += MINOR) {

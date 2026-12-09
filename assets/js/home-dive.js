@@ -59,7 +59,7 @@ const mean = a => a.flat().reduce((s, x) => s + x, 0) / a.flat().length;
 // follow the page theme. --dv-hi is read from CSS; the rest are image chrome.
 const ON = { text:'rgba(255,255,255,.94)', textDark:'rgba(10,12,16,.86)', pill:'rgba(8,10,14,.74)',
              shade:'rgba(8,10,14,.42)', black:'#000' };
-let HI = '141,177,238', MONO = 'monospace';
+let HI = '127,182,220', MONO = 'monospace';
 const hi = a => 'rgba(' + HI + ',' + a + ')';
 function readTheme(){
   const cs = getComputedStyle(document.getElementById('chapters'));
