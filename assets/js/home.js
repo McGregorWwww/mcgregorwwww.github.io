@@ -519,12 +519,16 @@ function fitCard(){
    PLAY THE STORY — a sweep hand walks 2022 → now, drawing the thread
    ============================================================================ */
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const PLAY_MS = 7600;
+const PLAY_MS = 4600;
 let playStart = 0, rafId = 0, played = false;
 
-function sampleAt(t){
-  const i = Math.max(0, Math.min(samples.length - 1, Math.round((t - T0) / 0.01)));
-  return samples[i];
+function sampleAtLen(target){
+  let lo = 0, hi = samples.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (samples[mid].len < target) lo = mid + 1; else hi = mid;
+  }
+  return samples[lo];
 }
 function domAtRadius(r){ return r < 230 ? 'med' : r < 322 ? 'nat' : 'hum'; }
 
@@ -544,9 +548,12 @@ function startPlay(){
 
 function playFrame(now){
   const u = Math.min(1, (now - playStart) / PLAY_MS);
-  const e = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;   // ease in-out
-  const t = T0 + e * (T1 - T0);
-  const s = sampleAt(t);
+  // Advance by visual arc length (not raw calendar years) with a gentle
+  // non-zero-start ease so the sparse 2022→2023 span glides briskly while
+  // the dense 2025 cluster gets room to breathe.
+  const e = 0.45 * u + 0.55 * smooth(u);
+  const s = sampleAtLen(e * threadLen);
+  const t = s.t;
 
   threadPath.style.strokeDashoffset = threadLen - s.len;
   const [sx, sy] = polar(425, angleOf(t));
@@ -595,10 +602,8 @@ function idleFrame(now){
   if (playing) return;
   if (threadVisible && !REDUCED) {
     const u = ((now - idleStart) % IDLE_MS) / IDLE_MS;
-    const target = u * threadLen;
-    let lo = 0, hi = samples.length - 1;
-    while (lo < hi) { const mid = (lo + hi) >> 1; if (samples[mid].len < target) lo = mid + 1; else hi = mid; }
-    spark.setAttribute('cx', f1(samples[lo].x)); spark.setAttribute('cy', f1(samples[lo].y));
+    const s = sampleAtLen(u * threadLen);
+    spark.setAttribute('cx', f1(s.x)); spark.setAttribute('cy', f1(s.y));
     spark.style.opacity = u > .94 ? (1 - u) / .06 : u < .04 ? u / .04 : 1;
   }
   rafId = requestAnimationFrame(idleFrame);
