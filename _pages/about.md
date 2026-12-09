@@ -38,7 +38,6 @@ redirect_from:
           <li><span class="when">2026.12</span><span><strong>1</strong> co-authored paper accepted in principle by <em>Nature&nbsp;Biomedical&nbsp;Engineering</em> &mdash; <a class="jump" href="#pub-xmedgpt">XMedGPT</a>.</span></li>
           <li><span class="when">2026.11</span><span><strong>1</strong> paper accepted in principle by <em>Nature&nbsp;Cancer</em> &mdash; <a class="jump" href="#pub-rcmed">SyRe</a>.</span></li>
           <li><span class="when">2026.10</span><span>Recognized as a CVPR&nbsp;2026 <em>Outstanding Reviewer</em>.</span></li>
-          <li><span class="when">2026.10</span><span><a class="jump" href="#pub-neuronspp">Neurons++</a>, the extended version of <a class="jump" href="#pub-neurons">Neurons</a> (ICCV&nbsp;2025), is now on arXiv: one visual-stream framework for both image and video reconstruction from fMRI, with neural-to-visual interpretability.</span></li>
           <li><span class="when">2026.08</span><span>Awarded the HKUST <em>Young Scientists Program Scholarship</em> 2025/26.</span></li>
           <li><span class="when">2026.05</span><span>Received the HKUST <em>RedBird Academic Excellence Award</em> for the second time (2025&ndash;26).</span></li>
           <li><span class="when">2026.05</span><span>Recognized as an ICML&nbsp;2026 <em>Gold Reviewer</em>.</span></li>
@@ -56,7 +55,7 @@ redirect_from:
         </ul>
       </div>
       <div class="news-foot">
-        <span id="news-pos">1 / 18</span>
+        <span id="news-pos">1 / 17</span>
         <div class="news-meter"><i id="news-meter"></i></div>
         <button id="news-up" aria-label="scroll news up">&uarr;</button>
         <button id="news-down" aria-label="scroll news down">&darr;</button>
