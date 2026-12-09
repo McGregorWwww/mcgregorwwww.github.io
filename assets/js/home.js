@@ -280,7 +280,7 @@ function buildMap(){
                         'aria-label':p.short + ', ' + p.venue + ' ' + p.year }, ng);
     const pin = el('g', { class:'pin' }, g);
     el('circle', { cx:f1(x), cy:f1(y), r:13, class:'halo', fill:col }, pin);
-    if (p.award || p.key) el('circle', { cx:f1(x), cy:f1(y), r:9.5, fill:'none', stroke:col, 'stroke-width':p.key ? 1 : .9 }, pin);
+    if (p.award) el('circle', { cx:f1(x), cy:f1(y), r:9.5, fill:'none', stroke:col, 'stroke-width':.9 }, pin);
     el('circle', { cx:f1(x), cy:f1(y), r:p.me ? 6 : 5, class:'dot',
                    fill:p.me ? col : 'var(--surface)', stroke:col, 'stroke-width':p.me ? 0 : 1.8 }, pin);
 
