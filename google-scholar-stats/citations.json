@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1758,
+   "cites": 1759,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -123,7 +123,7 @@
    "year": 2026
   },
   "KDNRnW0AAAAJ:YsMSGLbcyi4C": {
-   "cites": 128,
+   "cites": 127,
    "kind": "conference",
    "lead": true,
    "title": "AllSpark: Reborn Labeled Features from Unlabeled in Transformer for Semi-Supervised Semantic Segmentation",
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
