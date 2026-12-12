@@ -204,7 +204,7 @@
   "xmed-lab/MedRegA": 48,
   "xmed-lab/NEURONS": 31,
   "xmed-lab/NeuronsPlusPlus": 1,
-  "xmed-lab/SD-Messenger": 3,
+  "xmed-lab/SD-Messenger": 4,
   "xmed-lab/SemKey": 15,
   "xmed-lab/SyRe": 3,
   "xmed-lab/TAM": 194,
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
