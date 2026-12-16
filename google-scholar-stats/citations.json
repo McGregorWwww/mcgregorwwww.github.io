@@ -1,5 +1,5 @@
 {
- "citedby": 2792,
+ "citedby": 2799,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1769,
+   "cites": 1774,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -115,7 +115,7 @@
    "year": 2023
   },
   "KDNRnW0AAAAJ:YOwf2qJgpHMC": {
-   "cites": 2,
+   "cites": 3,
    "kind": "preprint",
    "lead": false,
    "title": "Escaping the BLEU Trap: A Signal-Grounded Framework with Decoupled Semantic Guidance for EEG-to-Text Decoding",
@@ -187,7 +187,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:ufrVoPGSRksC": {
-   "cites": 18,
+   "cites": 19,
    "kind": "journal",
    "lead": false,
    "title": "GlandSAM: Injecting Morphology Knowledge into Segment Anything Model for Label-free Gland Segmentation",
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
