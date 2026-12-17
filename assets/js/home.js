@@ -26,12 +26,17 @@ const DOMAINS = {
 // t = fractional year that places the paper on the time axis.
 // me: 1 = first / co-first author, 0 = co-author.
 const PUBS = [
+  { id:'trace', venue:'ICLR', year:2027, t:2027.05, dom:'hum', me:0, cats:['brain'], short:'TRACE',
+    title:'Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design',
+    authors:[['Yuchen Wang',0],['Yu Guo',0],['Haonan Wang',1],['Jingyu Lu',0],['Xiaomeng Li',0]],
+    img:'TRACE.png', links:[] },
   { id:'neuronspp', venue:'arXiv', year:2026, t:2026.77, dom:'hum', me:1, cats:['brain','interpret'], short:'Neurons++',
     // Journal extension of Neurons (ICCV 2025): adds image reconstruction.
     title:'Neurons++: A Unified Visual-Stream Framework for Image and Video Reconstruction from fMRI with Neural-to-Visual Interpretability',
     authors:[['Haonan Wang',1],['Yuchen Wang',0],['Jingyu Lu',0],['Qixiang Zhang',0],['Lehan Wang',0],['Xuanqi Huang',0],['Xiaomeng Li',0]],
     img:'NeuronsPP.jpg', links:[['Paper','https://arxiv.org/abs/2610.13763'],['Code','https://github.com/xmed-lab/NeuronsPlusPlus']] },
-  { id:'semkey', venue:'arXiv', year:2026, t:2026.22, dom:'hum', me:0, cats:['brain'], short:'SemKey',
+  { id:'semkey', venue:'arXiv', year:2026, t:2026.22, dom:'hum', me:0, offRing:1, mapR:322,
+    branchLabel:'Side branch · EEG-to-Text', cats:['brain'], short:'SemKey',
     title:'Escaping the BLEU Trap: A Signal-Grounded Framework with Decoupled Semantic Guidance for EEG-to-Text Decoding',
     authors:[['Yuchen Wang',0],['Haonan Wang',1],['Yu Guo',0],['Honglong Yang',0],['Xiaomeng Li',0]],
     img:'semkey.png', scholar:'KDNRnW0AAAAJ:YOwf2qJgpHMC', links:[['Paper','https://arxiv.org/abs/2603.03312'],['Code','https://github.com/xmed-lab/SemKey']] },
@@ -107,6 +112,7 @@ const LINKS = [
   ['tam','neurons',    'interpretable representation'],
   ['zebra','vcflow',   'subject-agnostic decoding'],
   ['neurons','neuronspp', 'image + video'],
+  ['semkey','trace',   'EEG decoding', { branch:1, bow:.92, lblDx:-14, lblDy:4 }],
 ];
 
 const IMG_BASE = (window.HOME_CONFIG && window.HOME_CONFIG.imgBase) || '/images/';
@@ -126,10 +132,10 @@ const byDom = d => PUBS.filter(p => p.dom === d);
    MAP GEOMETRY — polar: angle = time (left → right), radius = domain ring
    ============================================================================ */
 const CX = 470, CY = 470, CORE = 92;
-const T0 = 2022.0, T1 = 2026.9;
+const T0 = 2022.0, T1 = 2027.1;
 
 // Piecewise time → angle. 2025 gets the widest slice because it is the densest year.
-const T_KNOTS = [[2022.0,178],[2023.0,150],[2024.0,124],[2025.0,99],[2026.0,28],[2026.9,8]];
+const T_KNOTS = [[2022.0,178],[2023.0,150],[2024.0,124],[2025.0,102],[2026.0,34],[2027.0,11],[2027.1,8.5]];
 function angleOf(t){
   for (let i = 1; i < T_KNOTS.length; i++) {
     const [t0,a0] = T_KNOTS[i-1], [t1,a1] = T_KNOTS[i];
@@ -139,10 +145,11 @@ function angleOf(t){
 }
 const rad = d => d * Math.PI / 180;
 const polar = (r, deg) => [CX + r * Math.cos(rad(deg)), CY - r * Math.sin(rad(deg))];
+const radiusOf = p => p.mapR || DOMAINS[p.dom].r;
 const f1 = n => Math.round(n * 10) / 10;
 
 // The main thread: radius over time. Holds on a ring, then swoops to the next.
-const R_KNOTS = [[2022.0,184],[2023.75,184],[2024.15,276],[2025.12,282],[2025.5,368],[2026.9,368]];
+const R_KNOTS = [[2022.0,184],[2023.75,184],[2024.15,276],[2025.12,282],[2025.5,368],[2027.1,368]];
 const smooth = x => x * x * (3 - 2 * x);
 function threadR(t){
   for (let i = 1; i < R_KNOTS.length; i++) {
@@ -156,7 +163,7 @@ function threadR(t){
 const LBL_SIDE = { uctransnet:'out', dhc:'out', and:'out', allspark:'out',
                    medrega:'in', snd:'in', rcmed:'in', xmedgpt:'in',
                    unieval:'in', tam:'in',
-                   neurons:'out', zebra:'out', vcflow:'out', semkey:'out', neuronspp:'out' };
+                   neurons:'out', zebra:'out', vcflow:'out', semkey:'in', neuronspp:'out', trace:'out' };
 
 const NS = 'http://www.w3.org/2000/svg';
 function el(tag, attrs, parent){
@@ -199,7 +206,7 @@ function buildMap(){
   el('feMergeNode', { in:'b' }, m); el('feMergeNode', { in:'SourceGraphic' }, m);
 
   // year ticks
-  for (let y = 2022; y <= 2026; y++) {
+  for (let y = 2022; y <= 2027; y++) {
     const a = angleOf(y === 2022 ? 2022.02 : y);
     const tk = el('g', { class:'tick' }, svg);
     const [x0,y0] = polar(CORE + 8, a), [x1,y1] = polar(428, a);
@@ -228,7 +235,8 @@ function buildMap(){
   // rays from the core to each paper (shown on hover / focus)
   const rays = el('g', {}, svg);
   PUBS.forEach(p => {
-    const a = angleOf(p.t), r = DOMAINS[p.dom].r;
+    if (p.offRing) return;
+    const a = angleOf(p.t), r = radiusOf(p);
     const [x0,y0] = polar(CORE + 4, a), [x1,y1] = polar(r - 7, a);
     rayEls[p.id] = el('line', { x1:f1(x0), y1:f1(y0), x2:f1(x1), y2:f1(y1), class:'ray',
                                 stroke:p.key ? 'var(--crimson)' : DOMAINS[p.dom].color }, rays);
@@ -236,19 +244,21 @@ function buildMap(){
 
   // cross-domain idea links: quadratic chords bowed toward the core
   const lg = el('g', { id:'links' }, svg);
-  LINKS.forEach(([a, b, label]) => {
+  LINKS.forEach(([a, b, label, opts]) => {
+    const o = opts || {};
     const pa = PUB[a], pb = PUB[b];
-    const [ax,ay] = polar(DOMAINS[pa.dom].r, angleOf(pa.t));
-    const [bx,by] = polar(DOMAINS[pb.dom].r, angleOf(pb.t));
+    const [ax,ay] = polar(radiusOf(pa), angleOf(pa.t));
+    const [bx,by] = polar(radiusOf(pb), angleOf(pb.t));
     const mx = (ax + bx) / 2, my = (ay + by) / 2;
-    const qx = CX + (mx - CX) * .78, qy = CY + (my - CY) * .78;
+    const bow = o.bow || .78;
+    const qx = CX + (mx - CX) * bow, qy = CY + (my - CY) * bow;
     const path = el('path', { d:`M${f1(ax)} ${f1(ay)} Q${f1(qx)} ${f1(qy)} ${f1(bx)} ${f1(by)}`,
-                              class:'link', stroke:'var(--accent)' }, lg);
-    const lx = .25 * ax + .5 * qx + .25 * bx, ly = .25 * ay + .5 * qy + .25 * by;
+                              class:o.branch ? 'link branch' : 'link', stroke:'var(--accent)' }, lg);
+    const lx = .25 * ax + .5 * qx + .25 * bx + (o.lblDx || 0), ly = .25 * ay + .5 * qy + .25 * by + (o.lblDy || 0);
     const txt = el('text', { x:f1(lx), y:f1(ly - 5), class:'link-lbl', 'text-anchor':'middle',
                              fill:'var(--accent)' }, lg);
     txt.textContent = label;
-    linkEls.push({ a, b, path, txt });
+    linkEls.push({ a, b, path, txt, branch: !!o.branch });
   });
 
   // main thread — sampled so we can map time ↔ arc length
@@ -274,9 +284,10 @@ function buildMap(){
   // nodes
   const ng = el('g', { id:'nodes' }, svg);
   PUBS.forEach(p => {
-    const D = DOMAINS[p.dom], a = angleOf(p.t), [x,y] = polar(D.r, a);
+    const D = DOMAINS[p.dom], r = radiusOf(p), a = angleOf(p.t), [x,y] = polar(r, a);
     const col = p.key ? 'var(--crimson)' : D.color;
-    const g = el('g', { class:p.key ? 'node key' : 'node', 'data-id':p.id, 'data-dom':p.dom, tabindex:0, role:'button',
+    const cls = 'node' + (p.key ? ' key' : '') + (p.offRing ? ' off-ring' : '');
+    const g = el('g', { class:cls, 'data-id':p.id, 'data-dom':p.dom, tabindex:0, role:'button',
                         'aria-label':p.short + ', ' + p.venue + ' ' + p.year }, ng);
     const pin = el('g', { class:'pin' }, g);
     el('circle', { cx:f1(x), cy:f1(y), r:13, class:'halo', fill:col }, pin);
@@ -286,7 +297,7 @@ function buildMap(){
 
     // radial label, flipped on the left half so it always reads left → right
     const out = LBL_SIDE[p.id] !== 'in';
-    const [lx,ly] = polar(D.r + (out ? 13 : -13), a);
+    const [lx,ly] = polar(r + (out ? 13 : -13), a);
     const left = a > 90;
     const rot = left ? 180 - a : -a;
     const anchor = (out !== left) ? 'start' : 'end';
@@ -412,6 +423,9 @@ function setFocus(k, mapOnly){
   });
   Object.entries(laneEls).forEach(([d, l]) => l.classList.toggle('dimmed', k !== 'all' && d !== k));
   Object.entries(rayEls).forEach(([id, r]) => r.classList.toggle('on', k !== 'all' && PUB[id].dom === k));
+  linkEls.forEach(L => {
+    if (L.branch) L.path.classList.toggle('dim', k !== 'all' && PUB[L.a].dom !== k && PUB[L.b].dom !== k);
+  });
   const below = mapOnly ? 'all' : k;
   document.querySelectorAll('.chap').forEach(c => {
     c.classList.toggle('on', c.dataset.dom === below);
@@ -447,7 +461,7 @@ function hoverPaper(id){
   hcard.classList.add('live');
   hcard.innerHTML =
     '<img class="himg" src="' + IMG_BASE + p.img + '" alt="" />'
-    + '<p class="hk" style="color:' + D.color + '">' + D.rn + ' · ' + D.short + ' · ' + p.venue + ' ' + p.year + '</p>'
+    + '<p class="hk" style="color:' + D.color + '">' + (p.branchLabel || (D.rn + ' · ' + D.short)) + ' · ' + p.venue + ' ' + p.year + '</p>'
     + '<p class="ht">' + p.title + '</p>'
     + '<p class="ha">' + p.authors.map(authorHTML).join(', ') + '</p>'
     + '<p class="hm">' + roleOf(p) + (p.tag ? ' · <span class="htag">' + p.tag + '</span>' : '')
@@ -540,6 +554,7 @@ function startPlay(){
   pb.textContent = '■ Stop';
   pb.setAttribute('aria-label', 'Stop the story');
   Object.values(nodeEls).forEach(n => { n.classList.add('pend'); n.classList.remove('pop'); });
+  linkEls.forEach(L => { if (L.branch) L.path.classList.add('pend'); });
   threadPath.style.strokeDashoffset = threadLen;
   sweep.classList.add('on');
   playStart = performance.now();
@@ -570,6 +585,9 @@ function playFrame(now){
     const n = nodeEls[p.id];
     if (p.t <= t && n.classList.contains('pend')) { n.classList.remove('pend'); n.classList.add('pop'); }
   });
+  linkEls.forEach(L => {
+    if (L.branch && Math.max(PUB[L.a].t, PUB[L.b].t) <= t) L.path.classList.remove('pend');
+  });
   const d = domAtRadius(threadR(t));
   if (focus !== d) setFocus(d, true);
 
@@ -587,6 +605,7 @@ function finishPlay(){
   b.classList.remove('running'); b.textContent = '▶ Play';
   b.setAttribute('aria-label', 'Play the story');
   Object.values(nodeEls).forEach(n => n.classList.remove('pend'));
+  linkEls.forEach(L => { if (L.branch) L.path.classList.remove('pend'); });
   threadPath.style.strokeDashoffset = 0;
   sweep.classList.remove('on');
   setFocus('all');
@@ -632,6 +651,7 @@ function initThread(){
   else {
     // hide the dots until the story plays the first time the map is seen
     Object.values(nodeEls).forEach(n => n.classList.add('pend'));
+    linkEls.forEach(L => { if (L.branch) L.path.classList.add('pend'); });
     threadPath.style.strokeDashoffset = threadLen;
   }
   new IntersectionObserver(entries => entries.forEach(en => {
@@ -782,12 +802,12 @@ function initOrder(){
 function buildPubs(){
   // Built in the current order, so the first paint already needs no reshuffle.
   sortedPubs().forEach((p, i) => {
-    const D = DOMAINS[p.dom], href = p.links[0][1];
+    const D = DOMAINS[p.dom], links = p.links || [], href = (links[0] || [])[1] || '';
     const el = document.createElement('article');
     el.className = 'pub rv'; el.id = 'pub-' + p.id; el.style.setProperty('--c', D.color);
     // The title link is dropped from .plinks -- the h3 above already links to
     // the same target, so listing "Paper" again there was a duplicate.
-    const extra = p.links.slice(1);
+    const extra = links.slice(1);
     const repo = repoOf(p);
     // The citation line between title and authors. VENUES is keyed by the
     // acronym, so "(ICCV)" comes from the key itself -- no second list to keep
@@ -829,7 +849,7 @@ function buildPubs(){
       // stays empty, so an uncited paper does not pull its title up and
       // stagger it against the cited paper beside it in the two-up grid.
       + '<p class="venue"></p>'
-      + '<h3><a href="' + href + '" target="_blank" rel="noopener">' + p.title + '</a></h3>'
+      + '<h3>' + (href ? '<a href="' + href + '" target="_blank" rel="noopener">' + p.title + '</a>' : p.title) + '</h3>'
       + '<p class="pubinfo"><span class="pub-venue">' + venueLong + ', ' + p.year + '</span>'
       + (p.tag ? '<span class="ven-tag' + (p.award ? ' award' : '') + '">' + p.tag + '</span>' : '')
       + '</p>'

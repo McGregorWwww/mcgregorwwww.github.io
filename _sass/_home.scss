@@ -899,6 +899,25 @@ html[data-tpl="home"] .links-all .link{
   opacity:.38
 }
 
+/* Off-ring side branch (SemKey, EEG-to-Text): its dashed tether to TRACE stays
+   gently visible at rest so the off-ring node reads as an EEG side branch
+   rather than an unattached dot. */
+html[data-tpl="home"] .link.branch{
+  opacity:.52;stroke-dasharray:3 3
+}
+
+html[data-tpl="home"] .link.branch.dim{
+  opacity:.08
+}
+
+html[data-tpl="home"] .link.branch.pend{
+  opacity:0
+}
+
+html[data-tpl="home"] .link.branch.on{
+  opacity:1
+}
+
 html[data-tpl="home"] .node{
   cursor:pointer;
   /* Chrome paints a hard black rectangle around a focused SVG <g tabindex="0">.
