@@ -1,5 +1,5 @@
 {
- "citedby": 2808,
+ "citedby": 2815,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1780,
+   "cites": 1783,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -83,7 +83,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:Tyk-4Ss8FVUC": {
-   "cites": 121,
+   "cites": 122,
    "kind": "conference",
    "lead": true,
    "title": "DHC: Dual-debiased heterogeneous co-training framework for class-imbalanced semi-supervised medical image segmentation",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 216,
+   "cites": 218,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -187,7 +187,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:ufrVoPGSRksC": {
-   "cites": 19,
+   "cites": 20,
    "kind": "journal",
    "lead": false,
    "title": "GlandSAM: Injecting Morphology Knowledge into Segment Anything Model for Label-free Gland Segmentation",
@@ -219,5 +219,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
