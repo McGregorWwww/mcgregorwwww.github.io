@@ -208,6 +208,7 @@
   "xmed-lab/SemKey": 15,
   "xmed-lab/SyRe": 3,
   "xmed-lab/TAM": 194,
+  "xmed-lab/TRACE": 1,
   "xmed-lab/UniEval": 25,
   "xmed-lab/VCFLOW": 5,
   "xmed-lab/ZEBRA": 12
@@ -219,5 +220,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
