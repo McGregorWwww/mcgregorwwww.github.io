@@ -29,7 +29,7 @@ const PUBS = [
   { id:'trace', venue:'ICLR', year:2027, t:2027.05, dom:'hum', me:0, cats:['brain'], short:'TRACE',
     title:'Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design',
     authors:[['Yuchen Wang',0],['Yu Guo',0],['Haonan Wang',1],['Jingyu Lu',0],['Xiaomeng Li',0]],
-    img:'TRACE.png', links:[] },
+    img:'TRACE.png', links:[['Paper','https://arxiv.org/abs/2612.39051'],['Code','https://github.com/xmed-lab/TRACE']] },
   { id:'neuronspp', venue:'arXiv', year:2026, t:2026.77, dom:'hum', me:1, cats:['brain','interpret'], short:'Neurons++',
     // Journal extension of Neurons (ICCV 2025): adds image reconstruction.
     title:'Neurons++: A Unified Visual-Stream Framework for Image and Video Reconstruction from fMRI with Neural-to-Visual Interpretability',
