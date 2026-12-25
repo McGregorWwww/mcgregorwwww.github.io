@@ -1,5 +1,5 @@
 {
- "citedby": 2826,
+ "citedby": 2839,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1787,
+   "cites": 1791,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -59,7 +59,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:LkGwnXOMwfcC": {
-   "cites": 75,
+   "cites": 78,
    "kind": "conference",
    "lead": false,
    "title": "Touchstone benchmark: Are we on the right way for evaluating AI algorithms for medical segmentation?",
@@ -75,7 +75,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:Se3iqnhoufwC": {
-   "cites": 16,
+   "cites": 17,
    "kind": "conference",
    "lead": true,
    "title": "Neurons: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 221,
+   "cites": 222,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -139,7 +139,7 @@
    "year": 2026
   },
   "KDNRnW0AAAAJ:_FxGoFyzp5QC": {
-   "cites": 42,
+   "cites": 44,
    "kind": "conference",
    "lead": false,
    "title": "Interpretable bilingual multimodal large language model for diverse biomedical tasks",
@@ -147,7 +147,7 @@
    "year": 2024
   },
   "KDNRnW0AAAAJ:_kc_bZDykSQC": {
-   "cites": 0,
+   "cites": 1,
    "kind": "preprint",
    "lead": true,
    "title": "Neurons++: A Unified Visual-Stream Framework for Image and Video Reconstruction from fMRI with Neural-to-Visual Interpretability",
@@ -187,7 +187,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:ufrVoPGSRksC": {
-   "cites": 20,
+   "cites": 21,
    "kind": "journal",
    "lead": false,
    "title": "GlandSAM: Injecting Morphology Knowledge into Segment Anything Model for Label-free Gland Segmentation",
@@ -220,5 +220,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
