@@ -1,5 +1,5 @@
 {
- "citedby": 2839,
+ "citedby": 2842,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1791,
+   "cites": 1792,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 222,
+   "cites": 223,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -123,7 +123,7 @@
    "year": 2026
   },
   "KDNRnW0AAAAJ:YsMSGLbcyi4C": {
-   "cites": 129,
+   "cites": 130,
    "kind": "conference",
    "lead": true,
    "title": "AllSpark: Reborn Labeled Features from Unlabeled in Transformer for Semi-Supervised Semantic Segmentation",
@@ -220,5 +220,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
