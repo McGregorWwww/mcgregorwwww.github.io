@@ -1,5 +1,5 @@
 {
- "citedby": 2842,
+ "citedby": 2845,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1792,
+   "cites": 1795,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -19,7 +19,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:3fE2CSJIrl8C": {
-   "cites": 60,
+   "cites": 59,
    "kind": "conference",
    "lead": false,
    "title": "Token Activation Map to Visually Explain Multimodal LLMs",
@@ -59,7 +59,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:LkGwnXOMwfcC": {
-   "cites": 78,
+   "cites": 79,
    "kind": "conference",
    "lead": false,
    "title": "Touchstone benchmark: Are we on the right way for evaluating AI algorithms for medical segmentation?",
@@ -220,5 +220,5 @@
   "papers": 24,
   "preprint": 6
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
