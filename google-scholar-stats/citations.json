@@ -1,5 +1,5 @@
 {
- "citedby": 2845,
+ "citedby": 2848,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1795,
+   "cites": 1797,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -59,7 +59,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:LkGwnXOMwfcC": {
-   "cites": 79,
+   "cites": 80,
    "kind": "conference",
    "lead": false,
    "title": "Touchstone benchmark: Are we on the right way for evaluating AI algorithms for medical segmentation?",
@@ -154,6 +154,14 @@
    "venue": "arXiv preprint arXiv:2610.13763, 2026",
    "year": 2026
   },
+  "KDNRnW0AAAAJ:aqlVkmm33-oC": {
+   "cites": 0,
+   "kind": "conference",
+   "lead": false,
+   "title": "Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design",
+   "venue": "The Fifteenth International Conference on Learning Representations (ICLR), 2026",
+   "year": 2026
+  },
   "KDNRnW0AAAAJ:hqOjcs7Dif8C": {
    "cites": 48,
    "kind": "journal",
@@ -214,11 +222,11 @@
   "xmed-lab/ZEBRA": 12
  },
  "summary": {
-  "conference": 10,
+  "conference": 11,
   "journal": 8,
   "lead": 12,
-  "papers": 24,
+  "papers": 25,
   "preprint": 6
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
