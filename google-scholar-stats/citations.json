@@ -215,7 +215,7 @@
   "xmed-lab/SD-Messenger": 4,
   "xmed-lab/SemKey": 15,
   "xmed-lab/SyRe": 3,
-  "xmed-lab/TAM": 194,
+  "xmed-lab/TAM": 195,
   "xmed-lab/TRACE": 2,
   "xmed-lab/UniEval": 25,
   "xmed-lab/VCFLOW": 5,
@@ -228,5 +228,5 @@
   "papers": 25,
   "preprint": 6
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
