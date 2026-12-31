@@ -1,5 +1,5 @@
 {
- "citedby": 2849,
+ "citedby": 2847,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -43,7 +43,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:8k81kl-MbHgC": {
-   "cites": 23,
+   "cites": 22,
    "kind": "preprint",
    "lead": false,
    "title": "Unieval: Unified holistic evaluation for unified multimodal understanding and generation",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 222,
+   "cites": 221,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -228,5 +228,5 @@
   "papers": 25,
   "preprint": 6
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
