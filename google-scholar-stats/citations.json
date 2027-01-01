@@ -1,5 +1,5 @@
 {
- "citedby": 2847,
+ "citedby": 2852,
  "profile": "https://scholar.google.com/citations?user=KDNRnW0AAAAJ",
  "publications": {
   "KDNRnW0AAAAJ:0EnyYjriUFMC": {
@@ -11,7 +11,7 @@
    "year": 2022
   },
   "KDNRnW0AAAAJ:2osOgNQ5qMEC": {
-   "cites": 1799,
+   "cites": 1798,
    "kind": "conference",
    "lead": true,
    "title": "UCTransNet: Rethinking the Skip Connections in U-Net from a Channel-wise Perspective with Transformer",
@@ -59,7 +59,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:LkGwnXOMwfcC": {
-   "cites": 80,
+   "cites": 81,
    "kind": "conference",
    "lead": false,
    "title": "Touchstone benchmark: Are we on the right way for evaluating AI algorithms for medical segmentation?",
@@ -75,7 +75,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:Se3iqnhoufwC": {
-   "cites": 17,
+   "cites": 19,
    "kind": "conference",
    "lead": true,
    "title": "Neurons: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction",
@@ -99,7 +99,7 @@
    "year": 2025
   },
   "KDNRnW0AAAAJ:WF5omc3nYNoC": {
-   "cites": 221,
+   "cites": 222,
    "kind": "journal",
    "lead": true,
    "title": "Narrowing the semantic gaps in u-net with learnable skip connections: The case of medical image segmentation",
@@ -107,7 +107,7 @@
    "year": 2024
   },
   "KDNRnW0AAAAJ:Y0pCki6q_DkC": {
-   "cites": 106,
+   "cites": 107,
    "kind": "conference",
    "lead": true,
    "title": "Towards Generic Semi-Supervised Framework for Volumetric Medical Image Segmentation",
@@ -131,7 +131,7 @@
    "year": 2024
   },
   "KDNRnW0AAAAJ:Zph67rFs4hoC": {
-   "cites": 0,
+   "cites": 1,
    "kind": "conference",
    "lead": false,
    "title": "A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding",
@@ -228,5 +228,5 @@
   "papers": 25,
   "preprint": 6
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
